@@ -21,7 +21,7 @@ The first render that uses voices analyses the recordings and caches the result 
 | Path | What it holds |
 | --- | --- |
 | `soundkit/` | The toolkit |
-| `samples/` | Every recording the instruments play (about 215 MB) |
+| `samples/` | Every recording the instruments play (about 260 MB) |
 | `examples/demo.py` | A short piece that uses every instrument |
 | [`GUIDE.md`](GUIDE.md) | How to get a good result, and how to fix a bad one |
 | [`CREDITS.md`](CREDITS.md) | Sample sources and licences |
