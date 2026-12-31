@@ -1,0 +1,7 @@
+numpy
+scipy
+soundfile
+pyworld
+pedalboard
+pyloudnorm
+setuptools<81  # pyworld imports pkg_resources
